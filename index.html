@@ -2039,7 +2039,7 @@
       "name": "Kako funkcioniše online mentorstvo?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Dobiješ plan treninga i ishrane napravljen za tebe, sedmične provjere, korekciju tehnike preko videa i prilagodbe kako napreduješ. Radi se odakle god živiš, po tvom vremenu."
+        "text": "Dobiješ plan treninga i ishrane napravljen za tebe, ali i plan navika. Zajedno prođemo kroz organizaciju tvog dana: kada trenirati, kako složiti obroke, san i navike koje mijenjamo korak po korak. Svake sedmice mi se javiš, a ja prilagodim plan. Vježbe mi snimiš pa ti ispravim tehniku. Treniraš kad ti odgovara, gdje god da živiš."
       }
     },
     {
@@ -2245,7 +2245,7 @@
                     <h3 data-i18n="pillar_habits">Navike</h3>
                 </div>
             </div>
-            <p class="holistic-statement fade-up" data-i18n-html="holistic_statement">Ne radimo samo na tome da izgledaš bolje. Radimo na tome da se <span>osjećaš bolje, funkcionišeš bolje</span> i izgradiš navike koje imaju smisla za cijeli život.</p>
+            <p class="holistic-statement fade-up" data-i18n-html="holistic_statement">Ne radimo samo na izgledu. Cilj je da se <span>osjećaš dobro</span>, da imaš energije i da navike zadržiš i kad naša saradnja završi. Bolji izgled je <span>nuspojava</span> tih navika.</p>
         </div>
     </section>
 
@@ -2385,13 +2385,13 @@
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 7v10M18 7v10M3 9v6M21 9v6M6 12h12"/></svg>
                     </div>
                     <h3 data-i18n="tier_3_title">Personalni Treninzi Uživo</h3>
-                    <p data-i18n="tier_3_desc">Individualni rad u teretani, trening 1 na 1 ili u grupi od 2 do 3 osobe.</p>
+                    <p data-i18n="tier_3_desc">Treniramo zajedno u teretani, sami ili u maloj grupi od 2 do 3 osobe. Na svakom treningu sam pored tebe, a između treninga smo u kontaktu i online.</p>
                     <ul class="service-features">
                         <li data-i18n="tier_3_f1">Direktan nadzor tokom svakog treninga</li>
                         <li data-i18n="tier_3_f2">Korekcija tehnike</li>
                         <li data-i18n="tier_3_f3">Prilagođavanje opterećenja i praćenje napretka</li>
                         <li data-i18n="tier_3_f4">Individualni planovi ishrane i navika</li>
-                        <li data-i18n="tier_3_f5">Konsultacije</li>
+                        <li data-i18n="tier_3_f5">Online podrška između treninga: sve dobiješ napisano, uz dodatne konsultacije i stalnu komunikaciju</li>
                     </ul>
                     <div class="service-price service-price-request" data-i18n="price_on_request">Cijena na upit</div>
                 </div>
@@ -2548,135 +2548,6 @@
         </div>
     </section>
 
-    <section class="apply" id="apply" aria-label="Apply for coaching">
-        <div class="container">
-            <div class="apply-wrapper fade-up">
-                <div class="apply-header">
-                    <p class="section-label" data-i18n="apply_label">Kreni</p>
-                    <h2 class="section-title" data-i18n-html="apply_title">Prijavi Se Za <span>Coaching</span></h2>
-                    <p data-i18n="apply_desc">Popuni formu i javit ću ti se u roku od 24 sata da razgovaramo o ciljevima i programu koji ti najbolje odgovara.</p>
-                </div>
-
-                <form class="apply-form" id="applyForm" action="https://formsubmit.co/ensarcolpa@gmail.com" method="POST">
-                    <input type="hidden" name="_subject" value="New coaching application from website">
-                    <input type="hidden" name="_template" value="table">
-                    <input type="hidden" name="_captcha" value="false">
-                    <input type="text" name="_honey" style="display:none">
-
-                    <div class="apply-row">
-                        <div class="apply-field">
-                            <label for="apply-name" data-i18n="apply_field_name">Ime i Prezime</label>
-                            <input id="apply-name" name="name" type="text" required placeholder="Ime i prezime" data-ph-en="John Doe" data-ph-bs="Ime i prezime">
-                        </div>
-                        <div class="apply-field">
-                            <label for="apply-age" data-i18n="apply_field_age">Godine</label>
-                            <input id="apply-age" name="age" type="number" min="14" max="99" placeholder="28">
-                        </div>
-                    </div>
-
-                    <div class="apply-row">
-                        <div class="apply-field">
-                            <label for="apply-email" data-i18n="apply_field_email">Email</label>
-                            <input id="apply-email" name="email" type="email" required placeholder="tvoj@email.com" data-ph-en="you@email.com" data-ph-bs="tvoj@email.com">
-                        </div>
-                        <div class="apply-field">
-                            <label for="apply-phone" data-i18n="apply_field_phone">Telefon / WhatsApp</label>
-                            <input id="apply-phone" name="phone" type="tel" placeholder="+387 …">
-                        </div>
-                    </div>
-
-                    <div class="apply-field">
-                        <label for="apply-program" data-i18n="apply_field_program">Za koji program si zainteresovan/a?</label>
-                        <select id="apply-program" name="program" required>
-                            <option value="" data-i18n="apply_opt_choose">Odaberi program</option>
-                            <option value="Start: Individual Plan (199 KM)" data-i18n="apply_opt_start">Start: individualni plan (199 KM / 8 sedmica)</option>
-                            <option value="Online Mentorship 1-on-1" data-i18n="apply_opt_mentorship">Online mentorstvo 1 na 1 (500 KM / 8 sedmica)</option>
-                            <option value="Personal Training In Person (Sarajevo)" data-i18n="apply_opt_inperson">Personalni treninzi uživo (Sarajevo)</option>
-                            <option value="Not sure, recommend something" data-i18n="apply_opt_unsure">Nisam siguran/na, preporuči nešto</option>
-                        </select>
-                    </div>
-
-                    <div class="apply-field">
-                        <label for="apply-goal" data-i18n="apply_field_goal">Tvoj cilj i trenutna situacija</label>
-                        <textarea id="apply-goal" name="goal" required placeholder="Ukratko: gdje si sada, šta želiš postići i imaš li povrede ili ograničenja…" data-ph-en="Briefly: where you are now, where you want to get, and any injuries or constraints…" data-ph-bs="Ukratko: gdje si sada, šta želiš postići i imaš li povrede ili ograničenja…"></textarea>
-                    </div>
-
-                    <button type="submit" class="btn btn-primary apply-submit" data-i18n="apply_submit">Pošalji Prijavu</button>
-                    <p class="apply-disclaimer" data-i18n="apply_disclaimer">Javit ću ti se lično u roku od 24 sata. Tvoji podaci ostaju privatni.</p>
-                </form>
-
-                <div class="apply-success" id="applySuccess">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-                    <h3 data-i18n="apply_success_title">Prijava Poslana!</h3>
-                    <p data-i18n="apply_success_desc">Hvala, javit ću ti se u roku od 24 sata.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section class="faq" id="faq" aria-label="Česta pitanja">
-        <div class="container">
-            <p class="section-label" data-i18n="faq_label">Česta pitanja</p>
-            <h2 class="section-title" data-i18n-html="faq_title">Pitanja Koja Mi <span>Najčešće Postavljate</span></h2>
-            <div class="faq-list">
-                <details class="faq-item">
-                    <summary data-i18n="faq_q1">Gdje treniraš uživo u Sarajevu?</summary>
-                    <p data-i18n="faq_a1">U Sarajevu, u teretani UNIVERSUM (Malta) i PROGYM (Koševo). Trening je 1 na 1 ili u mini grupi od 2 do 3 osobe.</p>
-                </details>
-                <details class="faq-item">
-                    <summary data-i18n="faq_q2">Kako funkcioniše online mentorstvo?</summary>
-                    <p data-i18n="faq_a2">Dobiješ plan treninga i ishrane napravljen za tebe, sedmične provjere, korekciju tehnike preko videa i prilagodbe kako napreduješ. Radi se odakle god živiš, po tvom vremenu.</p>
-                </details>
-                <details class="faq-item">
-                    <summary data-i18n="faq_q3">Moram li gladovati ili biti na strogoj dijeti?</summary>
-                    <p data-i18n="faq_a3">Ne. Plan je složen od normalne hrane koju voliš, s dovoljno proteina i redovnim obrocima, tako da skidaš masnoću bez gladovanja.</p>
-                </details>
-                <details class="faq-item">
-                    <summary data-i18n="faq_q4">Početnik sam ili imam zdravstveni problem. Mogu li trenirati s tobom?</summary>
-                    <p data-i18n="faq_a4">Možeš. Većina klijenata krene kao početnici. Kod zdravstvenih problema trening se prilagođava tebi i prati preporuke tvog ljekara ili fizioterapeuta.</p>
-                </details>
-                <details class="faq-item">
-                    <summary data-i18n="faq_q5">Kako da počnem?</summary>
-                    <p data-i18n="faq_a5">Pošalji poruku na WhatsApp ili Instagram, ili popuni formular na ovoj stranici. Prvi razgovor je besplatan i bez obaveze.</p>
-                </details>
-            </div>
-        </div>
-    </section>
-
-    <section class="contact" id="contact" aria-label="Contact Ensar Colpa">
-        <div class="container">
-            <div class="contact-header fade-up">
-                <p class="section-label" data-i18n="contact_label">Stupi U Kontakt</p>
-                <h2 class="section-title" data-i18n-html="contact_title">Hajde Da Se <span>Čujemo</span></h2>
-                <p data-i18n="contact_desc">Spreman/a si krenuti? Javi se direktno na telefon ili Instagram. Bez formi, bez čekanja, samo iskren razgovor o tvojim ciljevima.</p>
-            </div>
-
-            <div class="contact-grid fade-up">
-                <div class="contact-card">
-                    <div class="contact-icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-                    </div>
-                    <h3 data-i18n="contact_phone_title">Pozovi ili Pošalji Poruku</h3>
-                    <span class="contact-value">+387 62 321 113</span>
-                    <p data-i18n="contact_phone_sub">Direktna linija: poziv, SMS ili WhatsApp</p>
-                    <a href="tel:+38762321113" class="btn btn-primary" data-i18n="contact_phone_btn">Pozovi Sada</a>
-                </div>
-
-                <div class="contact-card">
-                    <div class="contact-icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
-                    </div>
-                    <h3 data-i18n="contact_ig_title">Instagram DM</h3>
-                    <span class="contact-value">@ensar.colpa</span>
-                    <p data-i18n="contact_ig_sub">Pošalji mi DM bilo kada, najbrži način da me uhvatiš</p>
-                    <a href="https://www.instagram.com/ensar.colpa/" target="_blank" rel="noopener" class="btn btn-primary" data-i18n="contact_ig_btn">Pošalji Poruku na Instagramu</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- TESTIMONIALS / GOOGLE REVIEWS -->
     <section class="testimonials" id="testimonials" aria-label="Client testimonials from Google Reviews">
         <div class="container">
             <div class="testimonials-header fade-up">
@@ -2833,6 +2704,135 @@
         </div>
     </section>
 
+    <section class="apply" id="apply" aria-label="Apply for coaching">
+        <div class="container">
+            <div class="apply-wrapper fade-up">
+                <div class="apply-header">
+                    <p class="section-label" data-i18n="apply_label">Kreni</p>
+                    <h2 class="section-title" data-i18n-html="apply_title">Prijavi Se Za <span>Coaching</span></h2>
+                    <p data-i18n="apply_desc">Popuni formu i javit ću ti se u roku od 24 sata da razgovaramo o ciljevima i programu koji ti najbolje odgovara.</p>
+                </div>
+
+                <form class="apply-form" id="applyForm" action="https://formsubmit.co/ensarcolpa@gmail.com" method="POST">
+                    <input type="hidden" name="_subject" value="New coaching application from website">
+                    <input type="hidden" name="_template" value="table">
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="text" name="_honey" style="display:none">
+
+                    <div class="apply-row">
+                        <div class="apply-field">
+                            <label for="apply-name" data-i18n="apply_field_name">Ime i Prezime</label>
+                            <input id="apply-name" name="name" type="text" required placeholder="Ime i prezime" data-ph-en="John Doe" data-ph-bs="Ime i prezime">
+                        </div>
+                        <div class="apply-field">
+                            <label for="apply-age" data-i18n="apply_field_age">Godine</label>
+                            <input id="apply-age" name="age" type="number" min="14" max="99" placeholder="28">
+                        </div>
+                    </div>
+
+                    <div class="apply-row">
+                        <div class="apply-field">
+                            <label for="apply-email" data-i18n="apply_field_email">Email</label>
+                            <input id="apply-email" name="email" type="email" required placeholder="tvoj@email.com" data-ph-en="you@email.com" data-ph-bs="tvoj@email.com">
+                        </div>
+                        <div class="apply-field">
+                            <label for="apply-phone" data-i18n="apply_field_phone">Telefon / WhatsApp</label>
+                            <input id="apply-phone" name="phone" type="tel" placeholder="+387 …">
+                        </div>
+                    </div>
+
+                    <div class="apply-field">
+                        <label for="apply-program" data-i18n="apply_field_program">Za koji program si zainteresovan/a?</label>
+                        <select id="apply-program" name="program" required>
+                            <option value="" data-i18n="apply_opt_choose">Odaberi program</option>
+                            <option value="Start: Individual Plan (199 KM)" data-i18n="apply_opt_start">Start: individualni plan (199 KM / 8 sedmica)</option>
+                            <option value="Online Mentorship 1-on-1" data-i18n="apply_opt_mentorship">Online mentorstvo 1 na 1 (500 KM / 8 sedmica)</option>
+                            <option value="Personal Training In Person (Sarajevo)" data-i18n="apply_opt_inperson">Personalni treninzi uživo (Sarajevo)</option>
+                            <option value="Not sure, recommend something" data-i18n="apply_opt_unsure">Nisam siguran/na, preporuči nešto</option>
+                        </select>
+                    </div>
+
+                    <div class="apply-field">
+                        <label for="apply-goal" data-i18n="apply_field_goal">Tvoj cilj i trenutna situacija</label>
+                        <textarea id="apply-goal" name="goal" required placeholder="Ukratko: gdje si sada, šta želiš postići i imaš li povrede ili ograničenja…" data-ph-en="Briefly: where you are now, where you want to get, and any injuries or constraints…" data-ph-bs="Ukratko: gdje si sada, šta želiš postići i imaš li povrede ili ograničenja…"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary apply-submit" data-i18n="apply_submit">Pošalji Prijavu</button>
+                    <p class="apply-disclaimer" data-i18n="apply_disclaimer">Javit ću ti se lično u roku od 24 sata. Tvoji podaci ostaju privatni.</p>
+                </form>
+
+                <div class="apply-success" id="applySuccess">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                    <h3 data-i18n="apply_success_title">Prijava Poslana!</h3>
+                    <p data-i18n="apply_success_desc">Hvala, javit ću ti se u roku od 24 sata.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="faq" id="faq" aria-label="Česta pitanja">
+        <div class="container">
+            <p class="section-label" data-i18n="faq_label">Česta pitanja</p>
+            <h2 class="section-title" data-i18n-html="faq_title">Pitanja Koja Mi <span>Najčešće Postavljate</span></h2>
+            <div class="faq-list">
+                <details class="faq-item">
+                    <summary data-i18n="faq_q1">Gdje treniraš uživo u Sarajevu?</summary>
+                    <p data-i18n="faq_a1">U Sarajevu, u teretani UNIVERSUM (Malta) i PROGYM (Koševo). Trening je 1 na 1 ili u mini grupi od 2 do 3 osobe.</p>
+                </details>
+                <details class="faq-item">
+                    <summary data-i18n="faq_q2">Kako funkcioniše online mentorstvo?</summary>
+                    <p data-i18n="faq_a2">Dobiješ plan treninga i ishrane napravljen za tebe, ali i plan navika. Zajedno prođemo kroz organizaciju tvog dana: kada trenirati, kako složiti obroke, san i navike koje mijenjamo korak po korak. Svake sedmice mi se javiš, a ja prilagodim plan. Vježbe mi snimiš pa ti ispravim tehniku. Treniraš kad ti odgovara, gdje god da živiš.</p>
+                </details>
+                <details class="faq-item">
+                    <summary data-i18n="faq_q3">Moram li gladovati ili biti na strogoj dijeti?</summary>
+                    <p data-i18n="faq_a3">Ne. Plan je složen od normalne hrane koju voliš, s dovoljno proteina i redovnim obrocima, tako da skidaš masnoću bez gladovanja.</p>
+                </details>
+                <details class="faq-item">
+                    <summary data-i18n="faq_q4">Početnik sam ili imam zdravstveni problem. Mogu li trenirati s tobom?</summary>
+                    <p data-i18n="faq_a4">Možeš. Većina klijenata krene kao početnici. Kod zdravstvenih problema trening se prilagođava tebi i prati preporuke tvog ljekara ili fizioterapeuta.</p>
+                </details>
+                <details class="faq-item">
+                    <summary data-i18n="faq_q5">Kako da počnem?</summary>
+                    <p data-i18n="faq_a5">Pošalji poruku na WhatsApp ili Instagram, ili popuni formular na ovoj stranici. Prvi razgovor je besplatan i bez obaveze.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact" aria-label="Contact Ensar Colpa">
+        <div class="container">
+            <div class="contact-header fade-up">
+                <p class="section-label" data-i18n="contact_label">Stupi U Kontakt</p>
+                <h2 class="section-title" data-i18n-html="contact_title">Hajde Da Se <span>Čujemo</span></h2>
+                <p data-i18n="contact_desc">Spreman/a si krenuti? Javi se direktno na telefon ili Instagram. Bez formi, bez čekanja, samo iskren razgovor o tvojim ciljevima.</p>
+            </div>
+
+            <div class="contact-grid fade-up">
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    </div>
+                    <h3 data-i18n="contact_phone_title">Pozovi ili Pošalji Poruku</h3>
+                    <span class="contact-value">+387 62 321 113</span>
+                    <p data-i18n="contact_phone_sub">Direktna linija: poziv, SMS ili WhatsApp</p>
+                    <a href="tel:+38762321113" class="btn btn-primary" data-i18n="contact_phone_btn">Pozovi Sada</a>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                    </div>
+                    <h3 data-i18n="contact_ig_title">Instagram DM</h3>
+                    <span class="contact-value">@ensar.colpa</span>
+                    <p data-i18n="contact_ig_sub">Pošalji mi DM bilo kada, najbrži način da me uhvatiš</p>
+                    <a href="https://www.instagram.com/ensar.colpa/" target="_blank" rel="noopener" class="btn btn-primary" data-i18n="contact_ig_btn">Pošalji Poruku na Instagramu</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS / GOOGLE REVIEWS -->
     <!-- CTA -->
     <section class="cta">
         <div class="cta-content fade-up">
@@ -2994,7 +2994,7 @@
                 holistic_title: 'Health Is More Than What We <span>See In The Mirror</span>',
                 holistic_p1: "Our health doesn't depend only on training and nutrition. It's also shaped by sleep quality, stress levels, digestion, daily movement, recovery, and the habits we repeat day after day.",
                 holistic_p2: "That's why I look at every client individually and connect these factors into an approach tailored to their needs and goals.",
-                holistic_statement: "We don't just work on helping you look better. We work on helping you <span>feel better, function better</span>, and build habits that make sense for life.",
+                holistic_statement: "We don't just work on how you look. The goal is for you to <span>feel good</span>, have energy and keep your habits even after we finish working together. Looking better is a <span>side effect</span> of those habits.",
                 pillar_nutrition: 'Nutrition', pillar_training: 'Training', pillar_sleep: 'Sleep', pillar_stress: 'Stress',
                 pillar_digestion: 'Digestion', pillar_movement: 'Daily Movement', pillar_recovery: 'Recovery', pillar_habits: 'Habits',
 
@@ -3039,10 +3039,10 @@
                 tier_2_continue: 'Continued coaching: 400 KM for the following eight weeks.',
 
                 tier_3_label: 'Package 3 · In Person', tier_3_title: 'Personal Training In Person',
-                tier_3_desc: 'Individual work in the gym, 1-on-1 training, or in a group of 2 to 3 people.',
+                tier_3_desc: 'We train together in the gym, one-on-one or in a small group of 2 to 3 people. I am next to you at every session, and we stay in touch online between sessions.',
                 tier_3_f1: 'Direct supervision during every session', tier_3_f2: 'Technique correction',
                 tier_3_f3: 'Load adjustment and progress tracking', tier_3_f4: 'Individual nutrition and habit plans',
-                tier_3_f5: 'Consultations',
+                tier_3_f5: 'Online support between sessions: everything in writing, extra consultations and ongoing communication',
 
                 pricing_note: "Not sure which package is right for you? Get in touch. The first conversation is free and we'll pick the right one together.",
 
@@ -3103,7 +3103,7 @@
                 nav_process: 'How It Works',
                 faq_label: 'FAQ', faq_title: 'Frequently Asked <span>Questions</span>',
                 faq_q1: "Where do you train clients in person?", faq_a1: "In Sarajevo, at UNIVERSUM gym (Malta) and PROGYM (Koševo). Training is 1-on-1 or in a small group of 2 to 3 people.",
-                faq_q2: "How does online mentorship work?", faq_a2: "You get a training and nutrition plan made for you, weekly check-ins, technique feedback through videos and adjustments as you progress. It works from anywhere, in your own time zone.",
+                faq_q2: "How does online mentorship work?", faq_a2: "You get a training and nutrition plan made for you, plus a habits plan. Together we go through how to organize your day: when to train, how to set up your meals, sleep and the habits we change step by step. Every week you check in and I adjust the plan. You film your exercises and I correct your technique. You train when it suits you, wherever you live.",
                 faq_q3: "Do I have to starve or follow a strict diet?", faq_a3: "No. The plan is built around normal food you like, with enough protein and regular meals, so you lose fat without starving.",
                 faq_q4: "I am a beginner or have a health condition. Can I train with you?", faq_a4: "Yes. Most clients start as beginners. With a health condition, training is adapted to you and follows your doctor's or physiotherapist's recommendations.",
                 faq_q5: "How do I start?", faq_a5: "Send a message on WhatsApp or Instagram, or fill in the form on this page. The first conversation is free and without obligation."
@@ -3172,7 +3172,7 @@
                 holistic_title: 'Zdravlje Je Više Od Onoga Što Vidimo <span>U Ogledalu</span>',
                 holistic_p1: 'Naše zdravlje ne zavisi samo od treninga i ishrane. Na njega utiču i kvalitet sna, nivo stresa, probava, svakodnevno kretanje, oporavak i navike koje ponavljamo iz dana u dan.',
                 holistic_p2: 'Zato svakog klijenta posmatram individualno i povezujem ove faktore u pristup prilagođen njegovim potrebama i ciljevima.',
-                holistic_statement: 'Ne radimo samo na tome da izgledaš bolje. Radimo na tome da se <span>osjećaš bolje, funkcionišeš bolje</span> i izgradiš navike koje imaju smisla za cijeli život.',
+                holistic_statement: 'Ne radimo samo na izgledu. Cilj je da se <span>osjećaš dobro</span>, da imaš energije i da navike zadržiš i kad naša saradnja završi. Bolji izgled je <span>nuspojava</span> tih navika.',
                 pillar_nutrition: 'Ishrana', pillar_training: 'Trening', pillar_sleep: 'San', pillar_stress: 'Stres',
                 pillar_digestion: 'Probava', pillar_movement: 'Kretanje', pillar_recovery: 'Oporavak', pillar_habits: 'Navike',
 
@@ -3218,10 +3218,10 @@
                 tier_2_continue: 'Nastavak saradnje: 400 KM za narednih osam sedmica.',
 
                 tier_3_label: 'Paket 3 · Uživo', tier_3_title: 'Personalni Treninzi Uživo',
-                tier_3_desc: 'Individualni rad u teretani, trening 1 na 1 ili u grupi od 2 do 3 osobe.',
+                tier_3_desc: 'Treniramo zajedno u teretani, sami ili u maloj grupi od 2 do 3 osobe. Na svakom treningu sam pored tebe, a između treninga smo u kontaktu i online.',
                 tier_3_f1: 'Direktan nadzor tokom svakog treninga', tier_3_f2: 'Korekcija tehnike',
                 tier_3_f3: 'Prilagođavanje opterećenja i praćenje napretka', tier_3_f4: 'Individualni planovi ishrane i navika',
-                tier_3_f5: 'Konsultacije',
+                tier_3_f5: 'Online podrška između treninga: sve dobiješ napisano, uz dodatne konsultacije i stalnu komunikaciju',
 
 
                 // Transformations
@@ -3280,7 +3280,7 @@
                 nav_process: 'Saradnja',
                 faq_label: 'Česta pitanja', faq_title: 'Pitanja Koja Mi <span>Najčešće Postavljate</span>',
                 faq_q1: "Gdje treniraš uživo u Sarajevu?", faq_a1: "U Sarajevu, u teretani UNIVERSUM (Malta) i PROGYM (Koševo). Trening je 1 na 1 ili u mini grupi od 2 do 3 osobe.",
-                faq_q2: "Kako funkcioniše online mentorstvo?", faq_a2: "Dobiješ plan treninga i ishrane napravljen za tebe, sedmične provjere, korekciju tehnike preko videa i prilagodbe kako napreduješ. Radi se odakle god živiš, po tvom vremenu.",
+                faq_q2: "Kako funkcioniše online mentorstvo?", faq_a2: "Dobiješ plan treninga i ishrane napravljen za tebe, ali i plan navika. Zajedno prođemo kroz organizaciju tvog dana: kada trenirati, kako složiti obroke, san i navike koje mijenjamo korak po korak. Svake sedmice mi se javiš, a ja prilagodim plan. Vježbe mi snimiš pa ti ispravim tehniku. Treniraš kad ti odgovara, gdje god da živiš.",
                 faq_q3: "Moram li gladovati ili biti na strogoj dijeti?", faq_a3: "Ne. Plan je složen od normalne hrane koju voliš, s dovoljno proteina i redovnim obrocima, tako da skidaš masnoću bez gladovanja.",
                 faq_q4: "Početnik sam ili imam zdravstveni problem. Mogu li trenirati s tobom?", faq_a4: "Možeš. Većina klijenata krene kao početnici. Kod zdravstvenih problema trening se prilagođava tebi i prati preporuke tvog ljekara ili fizioterapeuta.",
                 faq_q5: "Kako da počnem?", faq_a5: "Pošalji poruku na WhatsApp ili Instagram, ili popuni formular na ovoj stranici. Prvi razgovor je besplatan i bez obaveze."
