@@ -1904,6 +1904,15 @@
         .logo span { color: var(--red) !important; }
         .footer-slogan { font-family: var(--font-heading); letter-spacing: 3px; color: var(--red); font-size: 0.9rem; margin: 6px 0 10px; }
         ::selection { background: #FFD000; color: #0C0C0E; }
+
+        /* ===== KAKO IZGLEDA SARADNJA ===== */
+        .process { padding: 90px 0; background: var(--black, #0c0c0e); }
+        .process-steps { list-style: none; margin: 40px 0 0; padding: 0; display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); }
+        .process-step { background: rgba(255,255,255,0.04); border: 1px solid rgba(255,208,0,0.25); border-radius: 14px; padding: 26px 22px; }
+        .process-num { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 50%; background: var(--gold, #FFD000); color: #0c0c0e; font-family: 'Anton', sans-serif; font-size: 1.3rem; margin-bottom: 14px; }
+        .process-step h3 { font-family: 'Anton', sans-serif; font-size: 1.35rem; letter-spacing: 0.5px; margin: 0 0 8px; color: var(--white, #fff); }
+        .process-step p { color: var(--gray-light, #bbb); font-size: 0.95rem; line-height: 1.6; margin: 0; }
+        .process-cta { text-align: center; margin-top: 36px; }
             .faq { padding: 90px 0; background: var(--dark); }
         .faq .container { max-width: 860px; text-align: center; }
         .faq-list { margin-top: 30px; text-align: left; }
@@ -2075,6 +2084,7 @@
                 <li><a href="#mentorship" data-i18n="nav_mentorship">Mentorstvo</a></li>
                 <li><a href="#services" data-i18n="nav_programs">Paketi</a></li>
                 <li><a href="#transformations" data-i18n="nav_transformations">Transformacije</a></li>
+                <li><a href="#saradnja" data-i18n="nav_process">Saradnja</a></li>
                 <li><a href="#testimonials" data-i18n="nav_reviews">Recenzije</a></li>
                 <li><a href="#apply" class="nav-book-btn" data-i18n="nav_apply_btn">Prijavi Se</a></li>
                 <li><button class="lang-toggle" onclick="toggleLang()" aria-label="Switch language">
@@ -2097,7 +2107,7 @@
 
     <main>
     <!-- HERO -->
-    <section class="hero" id="hero" aria-label="Hero — POKRENI SE! coaching sa Ensarom Čolpom">
+    <section class="hero" id="hero" aria-label="Hero: POKRENI SE! coaching sa Ensarom Čolpom">
         <div class="hero-bg">
             <img src="images/1-7.webp" alt="Personalni trener Ensar Čolpa, Sarajevo" loading="eager">
         </div>
@@ -2105,7 +2115,7 @@
             <div class="hero-content">
                 <span class="hero-badge" data-i18n="hero_badge">Personalni trener Sarajevo · Online mentorstvo</span>
                 <h1 data-i18n-html="hero_title">Bolji Izgled. <span class="highlight-red">Bolje Zdravlje.</span> <span class="highlight-gold">Bolji Život.</span></h1>
-                <p data-i18n="hero_desc">Održiva transformacija kroz pametnu ishranu, strukturirani trening i navike koje stvarno traju. Optimizuj svoje zdravlje, energiju, san i način razmišljanja — sa trenerom koji trenira 19 godina, a s klijentima radi 13.</p>
+                <p data-i18n="hero_desc">Održiva transformacija kroz pametnu ishranu, strukturirani trening i navike koje stvarno traju. Optimizuj svoje zdravlje, energiju, san i način razmišljanja, sa trenerom koji trenira 19 godina, a s klijentima radi 13.</p>
                 <div class="hero-buttons">
                     <a href="#apply" class="btn btn-primary" data-i18n="hero_cta_primary">Prijavi Se</a>
                     <a href="#services" class="btn btn-outline" data-i18n="hero_cta_secondary">Pogledaj Programe</a>
@@ -2138,8 +2148,8 @@
                 <div class="about-text">
                     <p class="section-label" data-i18n="about_label">O Meni</p>
                     <h2 class="section-title" data-i18n-html="about_title">Holistički Pristup <span>Tvom Zdravlju</span></h2>
-                    <p data-i18n="about_p1">Završio sam FASTO fakultet (Fakultet sporta i tjelesnog odgoja) Treniram 19 godina, a 13 godina radim s klijentima i vodim obične ljude do stvarnih, trajnih rezultata. Prava transformacija nije o ekstremnim fizikama — radi se o tome da se osjećaš dobro u svom tijelu, da imaš energiju, da dobro spavaš i gradiš navike koje traju.</p>
-                    <p data-i18n="about_p2">Moj coaching ide dalje od treninga. Pomažem klijentima da optimizuju krvnu sliku, hormone, kvalitet sna, digestiju, raspoloženje i mindset. Bilo da želiš skinuti kilograme, izgraditi snagu, popraviti nivoe energije ili se jednostavno osjećati prijatno u svom tijelu — svaki program je napravljen oko tvog stvarnog života.</p>
+                    <p data-i18n="about_p1">Završio sam FASTO fakultet (Fakultet sporta i tjelesnog odgoja). Treniram 19 godina, a 13 godina radim s klijentima i vodim obične ljude do stvarnih, trajnih rezultata. Prava transformacija nije o ekstremnim fizikama. Radi se o tome da se osjećaš dobro u svom tijelu, da imaš energiju, da dobro spavaš i gradiš navike koje traju.</p>
+                    <p data-i18n="about_p2">Moj coaching ide dalje od treninga. Pomažem klijentima da optimizuju krvnu sliku, hormone, kvalitet sna, digestiju, raspoloženje i mindset. Bilo da želiš skinuti kilograme, izgraditi snagu, popraviti nivoe energije ili se jednostavno osjećati prijatno u svom tijelu, svaki program je napravljen oko tvog stvarnog života.</p>
                     <div class="about-features">
                         <div class="about-feature">
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
@@ -2244,7 +2254,7 @@
             <div class="achievements-header fade-up">
                 <p class="section-label" data-i18n="achievements_label">Takmičarska Karijera</p>
                 <h2 class="section-title" data-i18n-html="achievements_title">Takmičarski <span>Uspjesi</span></h2>
-                <p data-i18n="achievements_desc">19 godina ozbiljnog treninga — dokazana na najvećim bodybuilding bina­ma. Iskustvo na kojem je sagrađen tvoj coaching.</p>
+                <p data-i18n="achievements_desc">19 godina ozbiljnog treninga, dokazanog na najvećim bodybuilding bina­ma. Iskustvo na kojem je sagrađen tvoj coaching.</p>
             </div>
 
             <div class="achievements-grid fade-up">
@@ -2256,7 +2266,7 @@
                     <div class="achievement-body">
                         <h3 class="achievement-title">Arnold Classic</h3>
                         <p class="achievement-meta" data-i18n="achv_arnold_meta">Top 3 Plasman</p>
-                        <p class="achievement-desc" data-i18n="achv_arnold_desc">Jedna od najprestižnijih bodybuilding scena na svijetu — top 3 plasman među elitnim međunarodnim takmičarima.</p>
+                        <p class="achievement-desc" data-i18n="achv_arnold_desc">Jedna od najprestižnijih bodybuilding scena na svijetu, top 3 plasman među elitnim međunarodnim takmičarima.</p>
                     </div>
                 </article>
 
@@ -2267,8 +2277,8 @@
                     </div>
                     <div class="achievement-body">
                         <h3 class="achievement-title">Jagodina Open</h3>
-                        <p class="achievement-meta" data-i18n="achv_jagodina_meta">1. Mjesto — Zlato</p>
-                        <p class="achievement-desc" data-i18n="achv_jagodina_desc">Prvo mjesto na bodybuilding takmičenju Jagodina Open — zlatna medalja u kategoriji.</p>
+                        <p class="achievement-meta" data-i18n="achv_jagodina_meta">1. mjesto, zlato</p>
+                        <p class="achievement-desc" data-i18n="achv_jagodina_desc">Prvo mjesto na bodybuilding takmičenju Jagodina Open, zlatna medalja u kategoriji.</p>
                     </div>
                 </article>
 
@@ -2279,8 +2289,8 @@
                     </div>
                     <div class="achievement-body">
                         <h3 class="achievement-title">Obrenovac Cup</h3>
-                        <p class="achievement-meta" data-i18n="achv_obrenovac_meta">1. Mjesto — Zlato</p>
-                        <p class="achievement-desc" data-i18n="achv_obrenovac_desc">Prvo mjesto na Obrenovac Cup-u — još jedna zlatna medalja kao dokaz konzistencije na regionalnoj bodybuilding sceni.</p>
+                        <p class="achievement-meta" data-i18n="achv_obrenovac_meta">1. mjesto, zlato</p>
+                        <p class="achievement-desc" data-i18n="achv_obrenovac_desc">Prvo mjesto na Obrenovac Cup-u, još jedna zlatna medalja kao dokaz konzistencije na regionalnoj bodybuilding sceni.</p>
                     </div>
                 </article>
             </div>
@@ -2288,11 +2298,11 @@
     </section>
 
     <!-- ONLINE MENTORSHIP SPOTLIGHT -->
-    <section class="mentorship" id="mentorship" aria-label="Online mentorship — 8 weeks">
+    <section class="mentorship" id="mentorship" aria-label="Online mentorship, 8 weeks">
         <div class="container">
             <div class="mentorship-grid fade-up">
                 <div class="mentorship-intro">
-                    <p class="section-label" data-i18n="ment_label">Online Mentorstvo — 8 Sedmica</p>
+                    <p class="section-label" data-i18n="ment_label">Online mentorstvo, 8 sedmica</p>
                     <h2 class="section-title" data-i18n-html="ment_title">Više Od Treninga <span>I Ishrane</span></h2>
                     <p class="mentorship-subtitle" data-i18n="ment_subtitle">Sistem za unapređenje izgleda, zdravlja i životnih navika.</p>
                     <p class="mentorship-desc" data-i18n="ment_desc">Individualni program prilagođen tvojim ciljevima, zdravstvenom stanju, mogućnostima i svakodnevnom životu. Uz kontinuirano praćenje i direktnu podršku, radimo na promjenama koje možeš dugoročno održati.</p>
@@ -2312,7 +2322,7 @@
                         <li data-i18n="ment_f4">Rad na snu, oporavku, probavi, stresu i svakodnevnim navikama</li>
                         <li data-i18n="ment_f5">Korekciju tehnike vježbanja putem videozapisa</li>
                         <li data-i18n="ment_f6">Praćenje ishrane, tjelesnih mjera, fotografija i napretka</li>
-                        <li data-i18n="ment_f7">Neograničene pisane konsultacije i 1–2 videokonsultacije tokom programa</li>
+                        <li data-i18n="ment_f7">Neograničene pisane konsultacije i 1 do 2 videokonsultacije tokom programa</li>
                         <li data-i18n="ment_f8">Individualne korekcije plana prema napretku i povratnim informacijama</li>
                     </ul>
                     <p class="mentorship-goal" data-i18n="ment_goal">Tvoj cilj nije samo promijeniti tijelo, nego naučiti kako da ga održavaš zdravim i funkcionalnim.</p>
@@ -2327,7 +2337,7 @@
             <div class="services-header fade-up">
                 <p class="section-label" data-i18n="programs_label">Paketi</p>
                 <h2 class="section-title" data-i18n-html="programs_title">Načini <span>Saradnje</span></h2>
-                <p style="color: var(--gray-light); margin-top: 12px; font-size: 0.95rem;" data-i18n="programs_intro">Od samostalnog individualnog plana do potpunog vođenja 1 na 1 — odaberi ono što ti odgovara.</p>
+                <p style="color: var(--gray-light); margin-top: 12px; font-size: 0.95rem;" data-i18n="programs_intro">Od samostalnog individualnog plana do potpunog vođenja 1 na 1, odaberi ono što ti odgovara.</p>
             </div>
             <div class="services-grid services-grid-tiers">
                 <div class="service-card fade-up">
@@ -2374,7 +2384,7 @@
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 7v10M18 7v10M3 9v6M21 9v6M6 12h12"/></svg>
                     </div>
                     <h3 data-i18n="tier_3_title">Personalni Treninzi Uživo</h3>
-                    <p data-i18n="tier_3_desc">Individualni rad u teretani — trening 1 na 1 ili u grupi od 2–3 osobe.</p>
+                    <p data-i18n="tier_3_desc">Individualni rad u teretani, trening 1 na 1 ili u grupi od 2 do 3 osobe.</p>
                     <ul class="service-features">
                         <li data-i18n="tier_3_f1">Direktan nadzor tokom svakog treninga</li>
                         <li data-i18n="tier_3_f2">Korekcija tehnike</li>
@@ -2386,7 +2396,7 @@
                 </div>
             </div>
 
-            <p class="pricing-note fade-up" data-i18n="pricing_note">Nisi siguran/na koji paket ti odgovara? Javi se — prvi razgovor je besplatan i zajedno ćemo odabrati pravi.</p>
+            <p class="pricing-note fade-up" data-i18n="pricing_note">Nisi siguran/na koji paket ti odgovara? Javi se. Prvi razgovor je besplatan i zajedno ćemo odabrati pravi.</p>
         </div>
     </section>
 
@@ -2500,6 +2510,43 @@
     </section>
 
     <!-- APPLY FOR COACHING -->
+    <section class="process" id="saradnja" aria-label="Kako izgleda saradnja">
+        <div class="container">
+            <p class="section-label" data-i18n="proc_label">Kako izgleda saradnja</p>
+            <h2 class="section-title" data-i18n-html="proc_title">Od prve poruke <span>do rezultata</span></h2>
+            <ol class="process-steps">
+                <li class="process-step fade-up">
+                    <span class="process-num">1</span>
+                    <h3 data-i18n="proc_s1_t">Javiš se</h3>
+                    <p data-i18n="proc_s1_d">Pošalji mi poruku na WhatsApp ili Instagram. Kratko porazgovaramo, desetak minuta, da vidimo šta ti treba i koji program ti odgovara.</p>
+                </li>
+                <li class="process-step fade-up">
+                    <span class="process-num">2</span>
+                    <h3 data-i18n="proc_s2_t">Upitnik</h3>
+                    <p data-i18n="proc_s2_d">Popuniš kratak upitnik o zdravlju, cilju, rasporedu i ishrani, da plan napravim baš za tebe, a ne po šablonu.</p>
+                </li>
+                <li class="process-step fade-up">
+                    <span class="process-num">3</span>
+                    <h3 data-i18n="proc_s3_t">Početak</h3>
+                    <p data-i18n="proc_s3_d">Prvi trening uživo ili prvi plan online. Na početku uradimo mjerenja i slike, da kasnije napredak vidimo brojkama, a ne samo osjećajem.</p>
+                </li>
+                <li class="process-step fade-up">
+                    <span class="process-num">4</span>
+                    <h3 data-i18n="proc_s4_t">Praćenje</h3>
+                    <p data-i18n="proc_s4_d">Svake sedmice mi javiš kako ide, kilažu i kako se osjećaš, a ja prilagođavam plan. Tehniku ispravljamo uživo ili preko videa.</p>
+                </li>
+                <li class="process-step fade-up">
+                    <span class="process-num">5</span>
+                    <h3 data-i18n="proc_s5_t">Rezultati</h3>
+                    <p data-i18n="proc_s5_d">Svake 4 sedmice ponovo mjerimo i gledamo šta radi. Cilj je da na kraju znaš i sam/a nastaviti, bez mene.</p>
+                </li>
+            </ol>
+            <div class="process-cta">
+                <a href="https://wa.me/38762321113?text=Zdravo%20Ensar!%20Zanima%20me%20saradnja." target="_blank" rel="noopener" class="btn btn-primary" data-i18n="proc_cta">Javi Mi Se Na WhatsApp</a>
+            </div>
+        </div>
+    </section>
+
     <section class="apply" id="apply" aria-label="Apply for coaching">
         <div class="container">
             <div class="apply-wrapper fade-up">
@@ -2540,11 +2587,11 @@
                     <div class="apply-field">
                         <label for="apply-program" data-i18n="apply_field_program">Za koji program si zainteresovan/a?</label>
                         <select id="apply-program" name="program" required>
-                            <option value="" data-i18n="apply_opt_choose">— Odaberi program —</option>
-                            <option value="Start — Individual Plan (199 KM)" data-i18n="apply_opt_start">Start — Individualni plan (199 KM / 8 sedmica)</option>
+                            <option value="" data-i18n="apply_opt_choose">Odaberi program</option>
+                            <option value="Start: Individual Plan (199 KM)" data-i18n="apply_opt_start">Start: individualni plan (199 KM / 8 sedmica)</option>
                             <option value="Online Mentorship 1-on-1" data-i18n="apply_opt_mentorship">Online mentorstvo 1 na 1 (500 KM / 8 sedmica)</option>
                             <option value="Personal Training In Person (Sarajevo)" data-i18n="apply_opt_inperson">Personalni treninzi uživo (Sarajevo)</option>
-                            <option value="Not sure — recommend something" data-i18n="apply_opt_unsure">Nisam siguran/na — preporuči nešto</option>
+                            <option value="Not sure, recommend something" data-i18n="apply_opt_unsure">Nisam siguran/na, preporuči nešto</option>
                         </select>
                     </div>
 
@@ -2560,7 +2607,7 @@
                 <div class="apply-success" id="applySuccess">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
                     <h3 data-i18n="apply_success_title">Prijava Poslana!</h3>
-                    <p data-i18n="apply_success_desc">Hvala — javit ću ti se u roku od 24 sata.</p>
+                    <p data-i18n="apply_success_desc">Hvala, javit ću ti se u roku od 24 sata.</p>
                 </div>
             </div>
         </div>
@@ -2601,7 +2648,7 @@
             <div class="contact-header fade-up">
                 <p class="section-label" data-i18n="contact_label">Stupi U Kontakt</p>
                 <h2 class="section-title" data-i18n-html="contact_title">Hajde Da Se <span>Čujemo</span></h2>
-                <p data-i18n="contact_desc">Spreman/a si krenuti? Javi se direktno na telefon ili Instagram. Bez formi, bez čekanja — samo iskren razgovor o tvojim ciljevima.</p>
+                <p data-i18n="contact_desc">Spreman/a si krenuti? Javi se direktno na telefon ili Instagram. Bez formi, bez čekanja, samo iskren razgovor o tvojim ciljevima.</p>
             </div>
 
             <div class="contact-grid fade-up">
@@ -2611,7 +2658,7 @@
                     </div>
                     <h3 data-i18n="contact_phone_title">Pozovi ili Pošalji Poruku</h3>
                     <span class="contact-value">+387 62 321 113</span>
-                    <p data-i18n="contact_phone_sub">Direktna linija — poziv, SMS ili WhatsApp</p>
+                    <p data-i18n="contact_phone_sub">Direktna linija: poziv, SMS ili WhatsApp</p>
                     <a href="tel:+38762321113" class="btn btn-primary" data-i18n="contact_phone_btn">Pozovi Sada</a>
                 </div>
 
@@ -2621,7 +2668,7 @@
                     </div>
                     <h3 data-i18n="contact_ig_title">Instagram DM</h3>
                     <span class="contact-value">@ensar.colpa</span>
-                    <p data-i18n="contact_ig_sub">Pošalji mi DM bilo kada — najbrži način da me uhvatiš</p>
+                    <p data-i18n="contact_ig_sub">Pošalji mi DM bilo kada, najbrži način da me uhvatiš</p>
                     <a href="https://www.instagram.com/ensar.colpa/" target="_blank" rel="noopener" class="btn btn-primary" data-i18n="contact_ig_btn">Pošalji Poruku na Instagramu</a>
                 </div>
             </div>
@@ -2790,7 +2837,7 @@
         <div class="cta-content fade-up">
             <p class="section-label" data-i18n="cta_label">Spreman/a?</p>
             <h2 data-i18n-html="cta_title">Vrijeme Je Da <span style="color: var(--gold);">Kreneš</span>?</h2>
-            <p data-i18n="cta_desc">Tvoj prvi razgovor je besplatan. Bez obaveze, bez pritiska — samo iskren razgovor o tome gdje si, kuda želiš ići i koji program te najbolje vodi tamo.</p>
+            <p data-i18n="cta_desc">Tvoj prvi razgovor je besplatan. Bez obaveze, bez pritiska, samo iskren razgovor o tome gdje si, kuda želiš ići i koji program te najbolje vodi tamo.</p>
             <a href="#apply" class="btn btn-primary" data-i18n="cta_btn">Prijavi Se Za Coaching</a>
         </div>
     </section>
@@ -2803,7 +2850,7 @@
                 <div class="footer-about">
                     <div class="logo">POKRENI <span>SE!</span></div>
                     <p class="footer-slogan">ZNANJE KOJE POKREĆE.</p>
-                    <p data-i18n="footer_about">POKRENI SE! Holistički coaching zdravlja i lifestylea za sve koji ozbiljno žele bolji izgled, bolje zdravlje i bolji život. Dostupno svuda — uživo i online.</p>
+                    <p data-i18n="footer_about">POKRENI SE! Holistički coaching zdravlja i lifestylea za sve koji ozbiljno žele bolji izgled, bolje zdravlje i bolji život. Dostupno svuda, uživo i online.</p>
                 </div>
                 <div>
                     <h4 data-i18n="footer_quicklinks">Brzi Linkovi</h4>
@@ -2889,21 +2936,21 @@
                 // Hero
                 hero_badge: 'Personal Trainer Sarajevo · Online Coaching',
                 hero_title: 'Look Better. <span class="highlight-red">Feel Better.</span> <span class="highlight-gold">Live Better.</span>',
-                hero_desc: "Sustainable transformation through smart nutrition, structured training, and habits that actually stick. Optimize your health, energy, sleep, and mindset — with a coach who has been training for 19 years and coaching clients for 13.",
+                hero_desc: "Sustainable transformation through smart nutrition, structured training, and habits that actually stick. Optimize your health, energy, sleep, and mindset, with a coach who has been training for 19 years and coaching clients for 13.",
                 hero_cta_primary: 'Apply Now', hero_cta_secondary: 'View Programs',
                 stat_experience: 'Years Coaching Clients', stat_lives: 'Transformations', stat_personal: 'Personalized Approach',
 
                 // Achievements
                 achievements_label: 'Competitive Career',
                 achievements_title: 'Stage <span>Achievements</span>',
-                achievements_desc: '19 years of training the right way — proven on the biggest stages in bodybuilding. This is the experience your coaching is built on.',
+                achievements_desc: '19 years of training the right way, proven on the biggest stages in bodybuilding. This is the experience your coaching is built on.',
                 achv_gold: 'Gold', achv_arnold_medal: 'Top 3',
                 achv_arnold_meta: 'Top 3 Finish',
-                achv_arnold_desc: 'One of the most prestigious bodybuilding stages in the world — a top 3 finish among elite international competitors.',
-                achv_jagodina_meta: '1st Place — Gold',
-                achv_jagodina_desc: 'First place at the Jagodina Open bodybuilding championship — gold medal in his category.',
-                achv_obrenovac_meta: '1st Place — Gold',
-                achv_obrenovac_desc: 'First place at the Obrenovac Cup — another gold medal proving consistency on the regional bodybuilding scene.',
+                achv_arnold_desc: 'One of the most prestigious bodybuilding stages in the world, a top 3 finish among elite international competitors.',
+                achv_jagodina_meta: '1st place, gold',
+                achv_jagodina_desc: 'First place at the Jagodina Open bodybuilding championship, gold medal in his category.',
+                achv_obrenovac_meta: '1st place, gold',
+                achv_obrenovac_desc: 'First place at the Obrenovac Cup, another gold medal proving consistency on the regional bodybuilding scene.',
 
                 // Apply form
                 apply_label: 'Get Started',
@@ -2912,22 +2959,22 @@
                 apply_field_name: 'Full Name', apply_field_age: 'Age',
                 apply_field_email: 'Email', apply_field_phone: 'Phone / WhatsApp',
                 apply_field_program: 'Which program are you interested in?',
-                apply_opt_choose: '— Choose a program —',
-                apply_opt_start: 'Start — Individual Plan (199 KM / 8 weeks)',
+                apply_opt_choose: 'Choose a program',
+                apply_opt_start: 'Start: Individual Plan (199 KM / 8 weeks)',
                 apply_opt_mentorship: 'Online Mentorship 1-on-1 (500 KM / 8 weeks)',
                 apply_opt_inperson: 'Personal Training In Person (Sarajevo)',
-                apply_opt_unsure: 'Not sure — recommend something',
+                apply_opt_unsure: 'Not sure, recommend something',
                 apply_field_goal: 'Your goal & current situation',
                 apply_submit: 'Send My Application',
                 apply_disclaimer: "I'll personally reply within 24 hours. Your info is private and never shared.",
                 apply_success_title: 'Application Sent!',
-                apply_success_desc: "Thanks — I'll get back to you within 24 hours.",
+                apply_success_desc: "Thanks, I'll get back to you within 24 hours.",
 
                 // About
                 about_label: 'About Me',
                 about_title: 'A Holistic Approach To <span>Your Health</span>',
-                about_p1: "I'm a graduate of the FASTO Faculty (Faculty of Sport and Physical Education) I have been training for 19 years and coaching everyday people toward real, lasting results for 13. Real transformation isn't about extreme physiques — it's about feeling good in your own body, having energy, sleeping well, and building habits that last.",
-                about_p2: 'My coaching goes beyond workouts. I help clients optimize blood markers, hormones, sleep quality, digestion, mood, and mindset. Whether you want to drop weight, build strength, fix your energy levels, or simply feel at home in your body — every program is built around your real life.',
+                about_p1: "I'm a graduate of the FASTO Faculty (Faculty of Sport and Physical Education). I have been training for 19 years and coaching everyday people toward real, lasting results for 13. Real transformation isn't about extreme physiques, it's about feeling good in your own body, having energy, sleeping well, and building habits that last.",
+                about_p2: 'My coaching goes beyond workouts. I help clients optimize blood markers, hormones, sleep quality, digestion, mood, and mindset. Whether you want to drop weight, build strength, fix your energy levels, or simply feel at home in your body, every program is built around your real life.',
                 about_feat_1: 'FASTO Graduate', about_feat_2: 'Health & Lifestyle', about_feat_3: 'Custom Nutrition',
                 about_feat_4: 'Mindset Coaching', about_feat_5: 'Sleep & Recovery', about_feat_6: 'Online & In-Person',
 
@@ -2937,7 +2984,7 @@
                 story_p1: "I didn't start studying health just to train others better. I started because I was searching for answers myself.",
                 story_p2: "Facing an autoimmune health condition, and years of searching for a solution, changed the way I see the human body. The approaches and therapies I tried didn't give me the answers I was looking for, and abroad I was even offered biological therapies, which I decided not to accept.",
                 story_p3: 'That led me to study nutrition, digestion, stress, sleep, supplementation, and the connection between lifestyle and health much more deeply.',
-                story_p4: 'Through my own experience and continuous learning, I developed the holistic approach I now use with my clients — built on individualization, tracking results, and understanding the person as a whole, not just their physical appearance.',
+                story_p4: 'Through my own experience and continuous learning, I developed the holistic approach I now use with my clients, built on individualization, tracking results, and understanding the person as a whole, not just their physical appearance.',
                 story_quote: 'My experience taught me that health requires the bigger picture, patience, and a willingness to ask the right questions.',
 
                 // Holistic approach
@@ -2950,7 +2997,7 @@
                 pillar_digestion: 'Digestion', pillar_movement: 'Daily Movement', pillar_recovery: 'Recovery', pillar_habits: 'Habits',
 
                 // Online mentorship spotlight
-                ment_label: 'Online Mentorship — 8 Weeks',
+                ment_label: 'Online Mentorship, 8 Weeks',
                 ment_title: 'More Than Training <span>And Nutrition</span>',
                 ment_subtitle: 'A system for improving your appearance, health, and everyday habits.',
                 ment_desc: 'An individual program tailored to your goals, health condition, abilities, and daily life. With continuous tracking and direct support, we work on changes you can maintain long-term.',
@@ -2964,14 +3011,14 @@
                 ment_f4: 'Work on sleep, recovery, digestion, stress, and daily habits',
                 ment_f5: 'Exercise technique correction via video',
                 ment_f6: 'Tracking of nutrition, body measurements, photos, and progress',
-                ment_f7: 'Unlimited written consultations and 1–2 video consultations during the program',
+                ment_f7: 'Unlimited written consultations and 1 do 2 video consultations during the program',
                 ment_f8: 'Individual plan adjustments based on progress and feedback',
-                ment_goal: "Your goal isn't just to change your body — it's to learn how to keep it healthy and functional.",
+                ment_goal: "Your goal isn't just to change your body, it's to learn how to keep it healthy and functional.",
 
                 // Packages
                 programs_label: 'Packages',
                 programs_title: 'Ways To <span>Work With Me</span>',
-                programs_intro: 'From a stand-alone individual plan to full 1-on-1 guidance — pick what fits where you are.',
+                programs_intro: 'From a stand-alone individual plan to full 1-on-1 guidance, pick what fits where you are.',
                 most_popular: 'Most Popular', per_8_weeks: '/ 8 weeks', per_first_8_weeks: '/ first 8 weeks', price_on_request: 'Price on request',
 
                 tier_1_label: 'Package 1 · Start', tier_1_title: 'Individual Plan',
@@ -2990,12 +3037,12 @@
                 tier_2_continue: 'Continued coaching: 400 KM for the following eight weeks.',
 
                 tier_3_label: 'Package 3 · In Person', tier_3_title: 'Personal Training In Person',
-                tier_3_desc: 'Individual work in the gym — 1-on-1 training, or in a group of 2–3 people.',
+                tier_3_desc: 'Individual work in the gym, 1-on-1 training, or in a group of 2 to 3 people.',
                 tier_3_f1: 'Direct supervision during every session', tier_3_f2: 'Technique correction',
                 tier_3_f3: 'Load adjustment and progress tracking', tier_3_f4: 'Individual nutrition and habit plans',
                 tier_3_f5: 'Consultations',
 
-                pricing_note: "Not sure which package is right for you? Get in touch — the first conversation is free and we'll pick the right one together.",
+                pricing_note: "Not sure which package is right for you? Get in touch. The first conversation is free and we'll pick the right one together.",
 
 
                 // Transformations
@@ -3011,12 +3058,12 @@
                 // Contact
                 contact_label: 'Get In Touch',
                 contact_title: "Let's <span>Connect</span>",
-                contact_desc: 'Ready to start? Reach out directly by phone or Instagram. No forms, no waiting — just a real conversation about your goals.',
+                contact_desc: 'Ready to start? Reach out directly by phone or Instagram. No forms, no waiting, just a real conversation about your goals.',
                 contact_phone_title: 'Call or Text',
-                contact_phone_sub: 'Direct line — call, text, or WhatsApp',
+                contact_phone_sub: 'Direct line: call, text, or WhatsApp',
                 contact_phone_btn: 'Call Now',
                 contact_ig_title: 'Instagram DM',
-                contact_ig_sub: 'DM me anytime — fastest way to reach me',
+                contact_ig_sub: 'DM me anytime, fastest way to reach me',
                 contact_ig_btn: 'Message on Instagram',
 
                 // Testimonials / Google Reviews
@@ -3026,18 +3073,32 @@
 
                 // CTA
                 cta_label: 'Ready?', cta_title: 'Ready To <span style="color: var(--gold);">Get Moving</span>?',
-                cta_desc: 'Your first call is free. No commitment, no pressure — just an honest conversation about where you are, where you want to go, and the right program to get you there.',
+                cta_desc: 'Your first call is free. No commitment, no pressure, just an honest conversation about where you are, where you want to go, and the right program to get you there.',
                 cta_btn: 'Apply For Coaching',
 
                 // Footer
-                footer_about: 'POKRENI SE! Holistic health and lifestyle coaching for anyone serious about looking better, feeling better, and living better. Available worldwide — in person and online.',
+                footer_about: 'POKRENI SE! Holistic health and lifestyle coaching for anyone serious about looking better, feeling better, and living better. Available worldwide, in person and online.',
                 footer_quicklinks: 'Quick Links', footer_programs: 'Programs', footer_contact: 'Contact',
                 available_worldwide: 'Available Worldwide', rights_reserved: 'All rights reserved.',
 
                 // Contact popup
                 popup_title: 'Ready For A Change?',
-                popup_desc: "Message me now — let's start your transformation!",
+                popup_desc: "Message me now, let's start your transformation!",
                 popup_wa: 'WhatsApp', popup_ig: 'Instagram',
+                proc_label: 'How It Works',
+                proc_title: 'From First Message <span>to Results</span>',
+                proc_cta: 'Message Me on WhatsApp',
+                proc_s1_t: 'Get in touch',
+                proc_s1_d: 'Send me a message on WhatsApp or Instagram. We have a short chat, about ten minutes, to see what you need and which program fits you.',
+                proc_s2_t: 'Questionnaire',
+                proc_s2_d: 'You fill in a short questionnaire about your health, goal, schedule and eating habits, so the plan is built for you, not from a template.',
+                proc_s3_t: 'The start',
+                proc_s3_d: 'Your first in-person session or your first online plan. We take measurements and photos at the start, so later we can see progress in numbers, not just feelings.',
+                proc_s4_t: 'Weekly check-ins',
+                proc_s4_d: 'Every week you tell me how it is going, your weight and how you feel, and I adjust the plan. We correct technique in person or by video.',
+                proc_s5_t: 'Results',
+                proc_s5_d: 'Every 4 weeks we measure again and see what is working. The goal is that in the end you know how to keep going on your own.',
+                nav_process: 'How It Works',
                 faq_label: 'FAQ', faq_title: 'Frequently Asked <span>Questions</span>',
                 faq_q1: "Where do you train clients in person?", faq_a1: "In Sarajevo, at UNIVERSUM gym (Malta) and PROGYM (Koševo). Training is 1-on-1 or in a small group of 2 to 3 people.",
                 faq_q2: "How does online mentorship work?", faq_a2: "You get a training and nutrition plan made for you, weekly check-ins, technique feedback through videos and adjustments as you progress. It works from anywhere, in your own time zone.",
@@ -3053,21 +3114,21 @@
                 // Hero
                 hero_badge: 'Personalni trener Sarajevo · Online mentorstvo',
                 hero_title: 'Bolji Izgled. <span class="highlight-red">Bolje Zdravlje.</span> <span class="highlight-gold">Bolji Život.</span>',
-                hero_desc: 'Održiva transformacija kroz pametnu ishranu, strukturirani trening i navike koje stvarno traju. Optimizuj svoje zdravlje, energiju, san i način razmišljanja — sa trenerom koji trenira 19 godina, a s klijentima radi 13.',
+                hero_desc: 'Održiva transformacija kroz pametnu ishranu, strukturirani trening i navike koje stvarno traju. Optimizuj svoje zdravlje, energiju, san i način razmišljanja, sa trenerom koji trenira 19 godina, a s klijentima radi 13.',
                 hero_cta_primary: 'Prijavi Se', hero_cta_secondary: 'Pogledaj Programe',
                 stat_experience: 'Godina s klijentima', stat_lives: 'Transformacija', stat_personal: 'Personalizovan Pristup',
 
                 // Achievements
                 achievements_label: 'Takmičarska Karijera',
                 achievements_title: 'Takmičarski <span>Uspjesi</span>',
-                achievements_desc: '19 godina ozbiljnog treninga — dokazana na najvećim bodybuilding bina­ma. Iskustvo na kojem je sagrađen tvoj coaching.',
+                achievements_desc: '19 godina ozbiljnog treninga, dokazanog na najvećim bodybuilding bina­ma. Iskustvo na kojem je sagrađen tvoj coaching.',
                 achv_gold: 'Zlato', achv_arnold_medal: 'Top 3',
                 achv_arnold_meta: 'Top 3 Plasman',
-                achv_arnold_desc: 'Jedna od najprestižnijih bodybuilding scena na svijetu — top 3 plasman među elitnim međunarodnim takmičarima.',
-                achv_jagodina_meta: '1. Mjesto — Zlato',
-                achv_jagodina_desc: 'Prvo mjesto na bodybuilding takmičenju Jagodina Open — zlatna medalja u kategoriji.',
-                achv_obrenovac_meta: '1. Mjesto — Zlato',
-                achv_obrenovac_desc: 'Prvo mjesto na Obrenovac Cup-u — još jedna zlatna medalja kao dokaz konzistencije na regionalnoj bodybuilding sceni.',
+                achv_arnold_desc: 'Jedna od najprestižnijih bodybuilding scena na svijetu, top 3 plasman među elitnim međunarodnim takmičarima.',
+                achv_jagodina_meta: '1. mjesto, zlato',
+                achv_jagodina_desc: 'Prvo mjesto na bodybuilding takmičenju Jagodina Open, zlatna medalja u kategoriji.',
+                achv_obrenovac_meta: '1. mjesto, zlato',
+                achv_obrenovac_desc: 'Prvo mjesto na Obrenovac Cup-u, još jedna zlatna medalja kao dokaz konzistencije na regionalnoj bodybuilding sceni.',
 
                 // Apply form
                 apply_label: 'Kreni',
@@ -3076,22 +3137,22 @@
                 apply_field_name: 'Ime i Prezime', apply_field_age: 'Godine',
                 apply_field_email: 'Email', apply_field_phone: 'Telefon / WhatsApp',
                 apply_field_program: 'Za koji program si zainteresovan/a?',
-                apply_opt_choose: '— Odaberi program —',
-                apply_opt_start: 'Start — Individualni plan (199 KM / 8 sedmica)',
+                apply_opt_choose: 'Odaberi program',
+                apply_opt_start: 'Start: individualni plan (199 KM / 8 sedmica)',
                 apply_opt_mentorship: 'Online mentorstvo 1 na 1 (500 KM / 8 sedmica)',
                 apply_opt_inperson: 'Personalni treninzi uživo (Sarajevo)',
-                apply_opt_unsure: 'Nisam siguran/na — preporuči nešto',
+                apply_opt_unsure: 'Nisam siguran/na, preporuči nešto',
                 apply_field_goal: 'Tvoj cilj i trenutna situacija',
                 apply_submit: 'Pošalji Prijavu',
                 apply_disclaimer: 'Javit ću ti se lično u roku od 24 sata. Tvoji podaci ostaju privatni.',
                 apply_success_title: 'Prijava Poslana!',
-                apply_success_desc: 'Hvala — javit ću ti se u roku od 24 sata.',
+                apply_success_desc: 'Hvala, javit ću ti se u roku od 24 sata.',
 
                 // About
                 about_label: 'O Meni',
                 about_title: 'Holistički Pristup <span>Tvom Zdravlju</span>',
-                about_p1: 'Završio sam FASTO fakultet (Fakultet sporta i tjelesnog odgoja) Treniram 19 godina, a 13 godina radim s klijentima i vodim obične ljude do stvarnih, trajnih rezultata. Prava transformacija nije o ekstremnim fizikama — radi se o tome da se osjećaš dobro u svom tijelu, da imaš energiju, da dobro spavaš i gradiš navike koje traju.',
-                about_p2: 'Moj coaching ide dalje od treninga. Pomažem klijentima da optimizuju krvnu sliku, hormone, kvalitet sna, digestiju, raspoloženje i mindset. Bilo da želiš skinuti kilograme, izgraditi snagu, popraviti nivoe energije ili se jednostavno osjećati prijatno u svom tijelu — svaki program je napravljen oko tvog stvarnog života.',
+                about_p1: 'Završio sam FASTO fakultet (Fakultet sporta i tjelesnog odgoja). Treniram 19 godina, a 13 godina radim s klijentima i vodim obične ljude do stvarnih, trajnih rezultata. Prava transformacija nije o ekstremnim fizikama. Radi se o tome da se osjećaš dobro u svom tijelu, da imaš energiju, da dobro spavaš i gradiš navike koje traju.',
+                about_p2: 'Moj coaching ide dalje od treninga. Pomažem klijentima da optimizuju krvnu sliku, hormone, kvalitet sna, digestiju, raspoloženje i mindset. Bilo da želiš skinuti kilograme, izgraditi snagu, popraviti nivoe energije ili se jednostavno osjećati prijatno u svom tijelu, svaki program je napravljen oko tvog stvarnog života.',
                 about_feat_1: 'FASTO Diplomirani', about_feat_2: 'Zdravlje i Lifestyle', about_feat_3: 'Personalizovana Ishrana',
                 about_feat_4: 'Mindset Coaching', about_feat_5: 'San i Oporavak', about_feat_6: 'Online i Uživo',
 
@@ -3114,7 +3175,7 @@
                 pillar_digestion: 'Probava', pillar_movement: 'Kretanje', pillar_recovery: 'Oporavak', pillar_habits: 'Navike',
 
                 // Online mentorstvo
-                ment_label: 'Online Mentorstvo — 8 Sedmica',
+                ment_label: 'Online mentorstvo, 8 sedmica',
                 ment_title: 'Više Od Treninga <span>I Ishrane</span>',
                 ment_subtitle: 'Sistem za unapređenje izgleda, zdravlja i životnih navika.',
                 ment_desc: 'Individualni program prilagođen tvojim ciljevima, zdravstvenom stanju, mogućnostima i svakodnevnom životu. Uz kontinuirano praćenje i direktnu podršku, radimo na promjenama koje možeš dugoročno održati.',
@@ -3128,16 +3189,16 @@
                 ment_f4: 'Rad na snu, oporavku, probavi, stresu i svakodnevnim navikama',
                 ment_f5: 'Korekciju tehnike vježbanja putem videozapisa',
                 ment_f6: 'Praćenje ishrane, tjelesnih mjera, fotografija i napretka',
-                ment_f7: 'Neograničene pisane konsultacije i 1–2 videokonsultacije tokom programa',
+                ment_f7: 'Neograničene pisane konsultacije i 1 do 2 videokonsultacije tokom programa',
                 ment_f8: 'Individualne korekcije plana prema napretku i povratnim informacijama',
                 ment_goal: 'Tvoj cilj nije samo promijeniti tijelo, nego naučiti kako da ga održavaš zdravim i funkcionalnim.',
 
                 // Paketi
                 programs_label: 'Paketi',
                 programs_title: 'Načini <span>Saradnje</span>',
-                programs_intro: 'Od samostalnog individualnog plana do potpunog vođenja 1 na 1 — odaberi ono što ti odgovara.',
+                programs_intro: 'Od samostalnog individualnog plana do potpunog vođenja 1 na 1, odaberi ono što ti odgovara.',
                 most_popular: 'Najpopularniji', per_8_weeks: '/ 8 sedmica', per_first_8_weeks: '/ prvih 8 sedmica', price_on_request: 'Cijena na upit',
-                pricing_note: 'Nisi siguran/na koji paket ti odgovara? Javi se — prvi razgovor je besplatan i zajedno ćemo odabrati pravi.',
+                pricing_note: 'Nisi siguran/na koji paket ti odgovara? Javi se. Prvi razgovor je besplatan i zajedno ćemo odabrati pravi.',
 
                 tier_1_label: 'Paket 1 · Start', tier_1_title: 'Individualni Plan',
                 tier_1_desc: 'Za osobe koje žele strukturu i mogu samostalno provoditi plan.',
@@ -3155,7 +3216,7 @@
                 tier_2_continue: 'Nastavak saradnje: 400 KM za narednih osam sedmica.',
 
                 tier_3_label: 'Paket 3 · Uživo', tier_3_title: 'Personalni Treninzi Uživo',
-                tier_3_desc: 'Individualni rad u teretani — trening 1 na 1 ili u grupi od 2–3 osobe.',
+                tier_3_desc: 'Individualni rad u teretani, trening 1 na 1 ili u grupi od 2 do 3 osobe.',
                 tier_3_f1: 'Direktan nadzor tokom svakog treninga', tier_3_f2: 'Korekcija tehnike',
                 tier_3_f3: 'Prilagođavanje opterećenja i praćenje napretka', tier_3_f4: 'Individualni planovi ishrane i navika',
                 tier_3_f5: 'Konsultacije',
@@ -3174,12 +3235,12 @@
                 // Contact
                 contact_label: 'Stupi U Kontakt',
                 contact_title: 'Hajde Da Se <span>Čujemo</span>',
-                contact_desc: 'Spreman/a si krenuti? Javi se direktno na telefon ili Instagram. Bez formi, bez čekanja — samo iskren razgovor o tvojim ciljevima.',
+                contact_desc: 'Spreman/a si krenuti? Javi se direktno na telefon ili Instagram. Bez formi, bez čekanja, samo iskren razgovor o tvojim ciljevima.',
                 contact_phone_title: 'Pozovi ili Pošalji Poruku',
-                contact_phone_sub: 'Direktna linija — poziv, SMS ili WhatsApp',
+                contact_phone_sub: 'Direktna linija: poziv, SMS ili WhatsApp',
                 contact_phone_btn: 'Pozovi Sada',
                 contact_ig_title: 'Instagram DM',
-                contact_ig_sub: 'Pošalji mi DM bilo kada — najbrži način da me uhvatiš',
+                contact_ig_sub: 'Pošalji mi DM bilo kada, najbrži način da me uhvatiš',
                 contact_ig_btn: 'Pošalji Poruku na Instagramu',
 
                 // Testimonials / Google Reviews
@@ -3189,11 +3250,11 @@
 
                 // CTA
                 cta_label: 'Spreman/a?', cta_title: 'Vrijeme Je Da <span style="color: var(--gold);">Kreneš</span>?',
-                cta_desc: 'Tvoj prvi razgovor je besplatan. Bez obaveze, bez pritiska — samo iskren razgovor o tome gdje si, kuda želiš ići i koji program te najbolje vodi tamo.',
+                cta_desc: 'Tvoj prvi razgovor je besplatan. Bez obaveze, bez pritiska, samo iskren razgovor o tome gdje si, kuda želiš ići i koji program te najbolje vodi tamo.',
                 cta_btn: 'Prijavi Se Za Coaching',
 
                 // Footer
-                footer_about: 'POKRENI SE! Holistički coaching zdravlja i lifestylea za sve koji ozbiljno žele bolji izgled, bolje zdravlje i bolji život. Dostupno svuda — uživo i online.',
+                footer_about: 'POKRENI SE! Holistički coaching zdravlja i lifestylea za sve koji ozbiljno žele bolji izgled, bolje zdravlje i bolji život. Dostupno svuda, uživo i online.',
                 footer_quicklinks: 'Brzi Linkovi', footer_programs: 'Programi', footer_contact: 'Kontakt',
                 available_worldwide: 'Dostupno Svuda', rights_reserved: 'Sva prava zadržana.',
 
@@ -3201,6 +3262,20 @@
                 popup_title: 'Spreman/a Za Promjenu?',
                 popup_desc: 'Javi mi se odmah, da počnemo tvoju transformaciju!',
                 popup_wa: 'WhatsApp', popup_ig: 'Instagram',
+                proc_label: 'Kako izgleda saradnja',
+                proc_title: 'Od prve poruke <span>do rezultata</span>',
+                proc_cta: 'Javi Mi Se Na WhatsApp',
+                proc_s1_t: 'Javiš se',
+                proc_s1_d: 'Pošalji mi poruku na WhatsApp ili Instagram. Kratko porazgovaramo, desetak minuta, da vidimo šta ti treba i koji program ti odgovara.',
+                proc_s2_t: 'Upitnik',
+                proc_s2_d: 'Popuniš kratak upitnik o zdravlju, cilju, rasporedu i ishrani, da plan napravim baš za tebe, a ne po šablonu.',
+                proc_s3_t: 'Početak',
+                proc_s3_d: 'Prvi trening uživo ili prvi plan online. Na početku uradimo mjerenja i slike, da kasnije napredak vidimo brojkama, a ne samo osjećajem.',
+                proc_s4_t: 'Praćenje',
+                proc_s4_d: 'Svake sedmice mi javiš kako ide, kilažu i kako se osjećaš, a ja prilagođavam plan. Tehniku ispravljamo uživo ili preko videa.',
+                proc_s5_t: 'Rezultati',
+                proc_s5_d: 'Svake 4 sedmice ponovo mjerimo i gledamo šta radi. Cilj je da na kraju znaš i sam/a nastaviti, bez mene.',
+                nav_process: 'Saradnja',
                 faq_label: 'Česta pitanja', faq_title: 'Pitanja Koja Mi <span>Najčešće Postavljate</span>',
                 faq_q1: "Gdje treniraš uživo u Sarajevu?", faq_a1: "U Sarajevu, u teretani UNIVERSUM (Malta) i PROGYM (Koševo). Trening je 1 na 1 ili u mini grupi od 2 do 3 osobe.",
                 faq_q2: "Kako funkcioniše online mentorstvo?", faq_a2: "Dobiješ plan treninga i ishrane napravljen za tebe, sedmične provjere, korekciju tehnike preko videa i prilagodbe kako napreduješ. Radi se odakle god živiš, po tvom vremenu.",
