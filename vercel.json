@@ -27,6 +27,9 @@
       ]
     }
   ],
+  "redirects": [
+    { "source": "/vodic", "destination": "https://pokreni-se-holisticki-vodic.lovable.app/", "permanent": false }
+  ],
   "rewrites": [
     { "source": "/(.*)", "destination": "/index.html" }
   ]
