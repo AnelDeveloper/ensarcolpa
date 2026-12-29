@@ -2014,6 +2014,13 @@
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
+          "name": "Online Premium mentorstvo (8 sedmica)"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
           "name": "Personalni treninzi uživo u Sarajevu, 1 na 1 ili mini grupa"
         }
       }
@@ -2312,6 +2319,7 @@
                         <span data-i18n="ment_price_period">/ 8 sedmica</span>
                     </div>
                     <p class="mentorship-continue" data-i18n-html="ment_continue">Nastavak saradnje: <strong>400 KM</strong> za svakih narednih 8 sedmica.</p>
+                    <p class="mentorship-continue" data-i18n-html="ment_premium"><strong>Online Premium: 700 KM</strong> / 8 sedmica. Videopoziv svake 2 sedmice, plan ishrane prilagođen svake sedmice i prednost u odgovorima. Preporučujem ga posebno našoj dijaspori.</p>
                     <a href="#apply" class="btn btn-primary" data-i18n="ment_cta" onclick="var s=document.getElementById('apply-program'); if(s) s.value='Online Mentorship 1-on-1';">Započni Mentorstvo</a>
                 </div>
                 <div class="mentorship-box">
@@ -2377,6 +2385,7 @@
                     </ul>
                     <div class="service-price">500 KM <small data-i18n="per_first_8_weeks">/ prvih 8 sedmica</small></div>
                     <p class="service-continuation" data-i18n="tier_2_continue">Nastavak saradnje: 400 KM za narednih osam sedmica.</p>
+                    <p class="service-continuation" data-i18n="tier_2_premium">Online Premium: 700 KM / 8 sedmica, s videopozivom svake 2 sedmice i sedmičnim prilagođavanjem ishrane.</p>
                 </div>
 
                 <div class="service-card service-card-premium fade-up">
@@ -2747,6 +2756,7 @@
                             <option value="" data-i18n="apply_opt_choose">Odaberi program</option>
                             <option value="Start: Individual Plan (199 KM)" data-i18n="apply_opt_start">Start: individualni plan (199 KM / 8 sedmica)</option>
                             <option value="Online Mentorship 1-on-1" data-i18n="apply_opt_mentorship">Online mentorstvo 1 na 1 (500 KM / 8 sedmica)</option>
+                            <option value="Online Premium" data-i18n="apply_opt_premium">Online Premium (700 KM / 8 sedmica)</option>
                             <option value="Personal Training In Person (Sarajevo)" data-i18n="apply_opt_inperson">Personalni treninzi uživo (Sarajevo)</option>
                             <option value="Not sure, recommend something" data-i18n="apply_opt_unsure">Nisam siguran/na, preporuči nešto</option>
                         </select>
@@ -2964,6 +2974,7 @@
                 apply_opt_choose: 'Choose a program',
                 apply_opt_start: 'Start: Individual Plan (199 KM / 8 weeks)',
                 apply_opt_mentorship: 'Online Mentorship 1-on-1 (500 KM / 8 weeks)',
+                apply_opt_premium: 'Online Premium (700 KM / 8 weeks)',
                 apply_opt_inperson: 'Personal Training In Person (Sarajevo)',
                 apply_opt_unsure: 'Not sure, recommend something',
                 apply_field_goal: 'Your goal & current situation',
@@ -3005,6 +3016,7 @@
                 ment_desc: 'An individual program tailored to your goals, health condition, abilities, and daily life. With continuous tracking and direct support, we work on changes you can maintain long-term.',
                 ment_price_period: '/ 8 weeks',
                 ment_continue: 'Continued coaching: <strong>400 KM</strong> for every following 8 weeks.',
+                ment_premium: '<strong>Online Premium: 700 KM</strong> / 8 weeks. Video call every 2 weeks, nutrition plan adjusted every week and priority replies. Especially recommended for clients living abroad.',
                 ment_cta: 'Start Mentorship',
                 ment_includes: "What's Included?",
                 ment_f1: 'Individual nutrition plan with precise portions and food alternatives',
@@ -3037,6 +3049,7 @@
                 tier_2_f5: 'Tracking of measurements, photos, weight, energy, sleep, and digestion',
                 tier_2_f6: 'Individual plan adjustments and work on sustainable habits',
                 tier_2_continue: 'Continued coaching: 400 KM for the following eight weeks.',
+                tier_2_premium: 'Online Premium: 700 KM / 8 weeks, with a video call every 2 weeks and weekly nutrition adjustments.',
 
                 tier_3_label: 'Package 3 · In Person', tier_3_title: 'Personal Training In Person',
                 tier_3_desc: 'We train together in the gym, one-on-one or in a small group of 2 to 3 people. I am next to you at every session, and we stay in touch online between sessions.',
@@ -3142,6 +3155,7 @@
                 apply_opt_choose: 'Odaberi program',
                 apply_opt_start: 'Start: individualni plan (199 KM / 8 sedmica)',
                 apply_opt_mentorship: 'Online mentorstvo 1 na 1 (500 KM / 8 sedmica)',
+                apply_opt_premium: 'Online Premium (700 KM / 8 sedmica)',
                 apply_opt_inperson: 'Personalni treninzi uživo (Sarajevo)',
                 apply_opt_unsure: 'Nisam siguran/na, preporuči nešto',
                 apply_field_goal: 'Tvoj cilj i trenutna situacija',
@@ -3183,6 +3197,7 @@
                 ment_desc: 'Individualni program prilagođen tvojim ciljevima, zdravstvenom stanju, mogućnostima i svakodnevnom životu. Uz kontinuirano praćenje i direktnu podršku, radimo na promjenama koje možeš dugoročno održati.',
                 ment_price_period: '/ 8 sedmica',
                 ment_continue: 'Nastavak saradnje: <strong>400 KM</strong> za svakih narednih 8 sedmica.',
+                ment_premium: '<strong>Online Premium: 700 KM</strong> / 8 sedmica. Videopoziv svake 2 sedmice, plan ishrane prilagođen svake sedmice i prednost u odgovorima. Preporučujem ga posebno našoj dijaspori.',
                 ment_cta: 'Započni Mentorstvo',
                 ment_includes: 'Šta uključuje?',
                 ment_f1: 'Individualni plan ishrane s preciznim gramažama i alternativama namirnica',
@@ -3216,6 +3231,7 @@
                 tier_2_f5: 'Praćenje mjera, fotografija, težine, energije, sna i probave',
                 tier_2_f6: 'Individualne korekcije plana i rad na održivim navikama',
                 tier_2_continue: 'Nastavak saradnje: 400 KM za narednih osam sedmica.',
+                tier_2_premium: 'Online Premium: 700 KM / 8 sedmica, s videopozivom svake 2 sedmice i sedmičnim prilagođavanjem ishrane.',
 
                 tier_3_label: 'Paket 3 · Uživo', tier_3_title: 'Personalni Treninzi Uživo',
                 tier_3_desc: 'Treniramo zajedno u teretani, sami ili u maloj grupi od 2 do 3 osobe. Na svakom treningu sam pored tebe, a između treninga smo u kontaktu i online.',
